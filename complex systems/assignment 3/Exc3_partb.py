@@ -1,6 +1,6 @@
 """
 3. Homework (Complex Systems Block) - parts 1b and 2b (print and discuss)
-Group 9: Bedia Nur ELMAS (5620510), Hatice AY (5620335), Mahyar Naeimi (5022688)
+Group 9: Bedia Nur ELMAS (5620510), Hatice AY (5620335), Mahyar Naeimi (5620668)
 
 1b: N = 200 SSA realisations of the Schloegl model up to T = 5, histogram of x1(T).
 2b: explicit Euler vs. analytical solution of the PK model for several time steps,
